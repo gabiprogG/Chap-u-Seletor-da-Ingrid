@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+
+    xmlns:android="http://schemas.android.com/apk/res/android"
+
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+
+    android:layout_width="match_parent"
+
+    android:layout_height="match_parent"
+
+    android:gravity="center_horizontal"
+
+    android:orientation="vertical"
+
+    android:padding="24dp"
+
+    tools:context=".MainActivity">
+
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="220dp"
+        android:layout_height="209dp"
+        android:layout_marginTop="50pt"
+        app:srcCompat="@drawable/harry_potter_cute2" />
+
+    <TextView
+
+        android:layout_width="wrap_content"
+
+        android:layout_height="wrap_content"
+
+        android:layout_marginBottom="24dp"
+
+        android:fontFamily="monospace"
+
+        android:paddingTop="10pt"
+
+        android:text="O que você mais valoriza?"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <RadioGroup
+
+        android:id="@+id/radioGroupCasas"
+
+        android:layout_width="wrap_content"
+
+        android:layout_height="wrap_content">
+
+
+        <RadioButton
+
+            android:id="@+id/radioCoragem"
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+
+            android:text="Coragem"
+
+            android:textSize="18sp" />
+
+
+        <RadioButton
+
+            android:id="@+id/radioSabedoria"
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+
+            android:text="Sabedoria"
+
+            android:textSize="18sp" />
+
+
+        <RadioButton
+
+            android:id="@+id/radioAmbicao"
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+
+            android:text="Ambição"
+
+            android:textSize="18sp" />
+
+
+        <RadioButton
+
+            android:id="@+id/radioLealdade"
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+
+            android:text="Lealdade"
+
+            android:textSize="18sp" />
+
+
+    </RadioGroup>
+
+
+    <Button
+
+        android:id="@+id/btnSortear"
+
+        android:layout_width="wrap_content"
+
+        android:layout_height="wrap_content"
+
+        android:layout_marginTop="32dp"
+
+        android:text="Descobrir minha casa!"
+        android:textColorLink="#E91E63" />
+
+
+</LinearLayout>
+
